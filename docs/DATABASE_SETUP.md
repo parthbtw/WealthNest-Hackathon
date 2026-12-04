@@ -35,9 +35,9 @@ This will create:
    - **Project URL** (looks like: `https://xxxxx.supabase.co`)
    - **anon public** key (under "Project API keys")
 
-## Step 4: Add Credentials to Replit
+## Step 4: Add Credentials to the App
 
-The credentials should already be added to your Replit Secrets. You can verify by checking the Secrets tab in the Tools panel.
+Copy `.env.example` to `.env` in the project root and set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` to these two values. Restart `npm run dev` after editing it.
 
 ## Step 5: Test the Setup
 
@@ -51,7 +51,7 @@ The credentials should already be added to your Replit Secrets. You can verify b
 - **Solution**: Make sure you ran the SQL schema in Supabase. Check the SQL Editor for any errors.
 
 **Issue**: "Unable to load your vaults" error
-- **Solution**: Verify your Supabase credentials are correct in Replit Secrets.
+- **Solution**: Verify the Supabase credentials in your `.env` file.
 
 **Issue**: Signup works but no redirect to dashboard
 - **Solution**: If email confirmation is enabled in Supabase, you'll need to confirm your email first. Check your email inbox for a confirmation link.

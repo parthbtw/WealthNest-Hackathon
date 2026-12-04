@@ -394,7 +394,7 @@ const getVaultInfo = (type) => {
 
 - **src/pages/VaultDetail.jsx** - Main vault component
 - **src/pages/Dashboard.jsx** - Vault cards with links
-- **replit.md** - Project documentation
+- **[README.md](../README.md)** - Project overview
 - **supabase_schema.sql** - Database schema
 - **tailwind.config.js** - Custom color configuration
 

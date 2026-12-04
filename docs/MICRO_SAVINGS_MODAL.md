@@ -291,7 +291,7 @@ Modal uses `z-50` to ensure it appears above all other content while maintaining
 ## Related Files
 
 - `src/pages/VaultDetail.jsx` - Main implementation
-- `replit.md` - Project documentation
+- [`README.md`](../README.md) - Project overview
 - `DEPOSIT_FEATURE.md` - Original deposit functionality
 - `supabase_schema.sql` - Database schema with transactions table
 

@@ -1,181 +1,190 @@
-# 💰 WealthNest - Super Wallet PWA
+<div align="center">
 
-A mobile-first Progressive Web App designed for unbanked and underbanked populations in emerging markets. Build your financial future with three specialized vaults.
+<img src="docs/images/banner.png" alt="WealthNest: an inclusive finance super-wallet. 1st Place, UAE Innovation Hackathon 2025" width="100%">
 
-## 🎯 Features
+<br>
 
-- **💰 Micro-Savings Vault** - Build wealth little by little through daily savings
-- **🛡️ Emergency Vault** - Create a financial safety net for unexpected events
-- **🏦 Pension Nest** - Secure your retirement with time-locked savings
-- **🔐 Secure Authentication** - Powered by Supabase Auth
-- **💸 Deposit Functionality** - Add funds to any vault with real-time updates
-- **📱 Mobile-First Design** - Optimized for emerging market users
-- **🎨 Professional Fintech Styling** - Dark forest green (#1B4332) + Gold accents (#D4AF37)
+[![1st Place](https://img.shields.io/badge/%F0%9F%8F%86_1st_Place-UAE_Innovation_Hackathon_2025-D4AF37?style=for-the-badge&labelColor=1B4332)](#-the-hackathon)
+[![800+ registrants](https://img.shields.io/badge/out_of-800%2B_registrants-D4AF37?style=for-the-badge&labelColor=1B4332)](#-the-hackathon)
 
-## 🚀 Quick Start
+[![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev)
+[![Vite](https://img.shields.io/badge/Vite_7-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vite.dev)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)](https://tailwindcss.com)
+[![Supabase](https://img.shields.io/badge/Supabase-1C1C1C?style=flat-square&logo=supabase&logoColor=3ECF8E)](https://supabase.com)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-D4AF37?style=flat-square)](LICENSE)
 
-### ⚠️ IMPORTANT: Database Setup Required First!
+**Save a little every day, protect against emergencies and grow a pension, all from a phone.**
 
-**The app will not work until you set up the Supabase database!**
+[Features](#-features) · [Screenshots](#-screenshots) · [How it works](#-how-it-works) · [Run it yourself](#-run-it-yourself) · [Docs](#-documentation)
 
-If you see **"Unable to load your vaults"** after signup, you haven't completed the database setup yet.
-
-📖 **See [QUICK_START.md](QUICK_START.md) for complete step-by-step instructions**
-
-### Quick Setup Checklist
-
-1. ✅ Create a Supabase project at [supabase.com](https://supabase.com)
-2. ✅ Open SQL Editor in Supabase dashboard
-3. ✅ Copy **all 91 lines** from `supabase_schema.sql`
-4. ✅ Paste and click **RUN** in Supabase SQL Editor
-5. ✅ Verify you see: "Success. No rows returned"
-6. ✅ Add Supabase credentials to Replit Secrets (if not already done)
-7. ✅ Sign up and enjoy your vaults!
-
-## 📁 Project Structure
-
-```
-WealthNest/
-├── src/
-│   ├── components/          # Reusable components
-│   │   └── ProtectedRoute.jsx
-│   ├── contexts/            # React contexts
-│   │   └── AuthContext.jsx
-│   ├── lib/                 # Utilities and configs
-│   │   └── supabaseClient.js
-│   ├── pages/               # Page components
-│   │   ├── Splash.jsx       # Landing page
-│   │   ├── Login.jsx        # User login
-│   │   ├── Signup.jsx       # User registration
-│   │   ├── Dashboard.jsx    # Vault overview
-│   │   └── VaultDetail.jsx  # Individual vault
-│   ├── App.jsx              # Main app router
-│   ├── main.jsx             # Entry point
-│   └── index.css            # Global styles
-├── supabase_schema.sql      # ⚠️ RUN THIS IN SUPABASE!
-├── DATABASE_SETUP.md        # Detailed setup guide
-├── QUICK_START.md           # Fast setup instructions
-├── DEPOSIT_FEATURE.md       # Deposit functionality docs
-└── replit.md                # Project architecture
-```
-
-## 🛠 Technology Stack
-
-- **Frontend:** React 18 + Vite
-- **Styling:** Tailwind CSS with custom fintech theme
-- **Backend:** Supabase (Authentication + PostgreSQL)
-- **Routing:** React Router DOM v6
-- **Deployment:** Replit (configured for port 5000)
-
-## 📖 Documentation
-
-- **[QUICK_START.md](QUICK_START.md)** - Complete setup guide (START HERE!)
-- **[DATABASE_SETUP.md](DATABASE_SETUP.md)** - Detailed database instructions
-- **[DEPOSIT_FEATURE.md](DEPOSIT_FEATURE.md)** - How deposits work
-- **[replit.md](replit.md)** - Technical architecture and preferences
-
-## 🐛 Troubleshooting
-
-### "Unable to load your vaults" after signup
-**Cause:** Database tables haven't been created yet  
-**Solution:** 
-1. Go to your Supabase project dashboard
-2. Click **SQL Editor** in the sidebar
-3. Create a new query
-4. Copy **all** of `supabase_schema.sql` (91 lines)
-5. Paste and click **RUN**
-6. You should see: "Success. No rows returned"
-
-### "Could not find the table" error in browser console
-**Cause:** Same as above - tables don't exist  
-**Solution:** Run the SQL schema in Supabase SQL Editor
-
-### "No vaults found" but no error message
-**Cause:** Database trigger didn't fire or failed  
-**Solution:** 
-1. Verify the trigger exists in Supabase (check Functions section)
-2. Check Supabase logs for errors
-3. Try creating vaults manually via SQL Editor
-
-### Email confirmation required after signup
-**Cause:** Email confirmation is enabled in Supabase  
-**Solutions:**
-- **Option A:** Check your email for the confirmation link
-- **Option B:** Disable email confirmation for testing:
-  1. Go to Supabase > Authentication > Providers
-  2. Click on Email
-  3. Toggle off "Confirm email"
-  4. Save changes
-
-### Server not starting or port 5000 in use
-**Solution:** Restart the workflow from Replit's interface
-
-## 🎨 Design System
-
-### Colors
-- **Primary:** Dark Forest Green (`#1B4332`, `#081C15`, `#2D6A4F`)
-- **Accent:** Gold (`#D4AF37`, `#F4E4A6`, `#B8941F`)
-- **Background:** Deep Green (`#081C15`)
-
-### Typography
-- System fonts for optimal mobile performance
-- Clear hierarchy with bold headings
-- Accessible contrast ratios for readability
-
-## 🔒 Security Features
-
-- ✅ Row Level Security (RLS) policies on all database tables
-- ✅ Automatic profile and vault creation via database triggers
-- ✅ Secure authentication with Supabase Auth
-- ✅ Environment variables for API keys (never committed to git)
-- ✅ Users can only access their own data
-- ✅ SQL injection prevention via Supabase client
-
-## 📱 Features Status
-
-### ✅ Implemented
-- [x] User authentication (signup, login, logout)
-- [x] Protected routes for authenticated pages
-- [x] Three vault types with automatic creation
-- [x] Dashboard with vault overview
-- [x] Individual vault detail pages
-- [x] Deposit functionality with validation
-- [x] Real-time balance updates
-- [x] Transaction history recording
-- [x] Mobile-first responsive design
-- [x] Professional fintech styling
-
-### 🚧 Coming Soon
-- [ ] Withdrawal functionality
-- [ ] Transaction history display
-- [ ] Pension vault time-lock (age-based withdrawal restrictions)
-- [ ] Biometric authentication
-- [ ] Offline support (PWA features)
-- [ ] Push notifications
-- [ ] Multi-currency support
-- [ ] Goal setting and tracking
-
-## 🤝 Contributing
-
-This is a demo project. Feel free to fork and customize for your needs!
-
-## 📄 License
-
-MIT License - Feel free to use this project as a template
-
-## 🙏 Acknowledgments
-
-Built with:
-- [React](https://react.dev/) - UI framework
-- [Vite](https://vitejs.dev/) - Build tool
-- [Supabase](https://supabase.com/) - Backend and authentication
-- [Tailwind CSS](https://tailwindcss.com/) - Styling
-- [React Router](https://reactrouter.com/) - Routing
-- [Replit](https://replit.com/) - Development platform
+</div>
 
 ---
 
-**🆘 Need help?** 
-- Quick setup: [QUICK_START.md](QUICK_START.md)
-- Database issues: [DATABASE_SETUP.md](DATABASE_SETUP.md)
-- Feature docs: [DEPOSIT_FEATURE.md](DEPOSIT_FEATURE.md)
+## 🌍 Why WealthNest
+
+Hundreds of millions of people, many of them migrant and informal workers, earn money but have no bank account to keep it in. Without one there's no easy way to save, no buffer for emergencies and no pension. WealthNest is a mobile-first **super-wallet** built for them: one simple app that turns small, irregular amounts into three habits that build long-term security.
+
+<div align="center">
+  <img src="docs/images/showcase.png" alt="WealthNest screens: splash, dashboard, Pension Nest, Smart Goals and WealthAI" width="100%">
+</div>
+
+## ✨ Features
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 💰 Micro-Savings Vault
+The everyday wallet. Top up through money exchange partners or a wallet top-up, a little at a time, and use it to fund everything else.
+
+</td>
+<td width="33%" valign="top">
+
+### 🛡️ Emergency Vault
+A safety net. A small 0.5% withdrawal fee nudges people to leave it alone, and a 0.25% annual **parking incentive** rewards keeping money there. Includes a micro-insurance toggle (a UI concept).
+
+</td>
+<td width="33%" valign="top">
+
+### 🏦 Pension Nest
+Time-locked retirement savings. Pick a target year at least 10 years out; deposits lock for a year, vest over time, and a full withdrawal after 10 vested years and the target year earns a **2% bonus**.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 💸 One-Click Transfers
+Send money to anyone on WealthNest with their **6-digit WealthNest ID** or email, with self-transfer and balance checks.
+
+</td>
+<td valign="top">
+
+### 🎯 Smart Goals
+Name a goal (school fees, a sewing machine), set a target and allocate savings to it, with progress bars and completion badges.
+
+</td>
+<td valign="top">
+
+### 🤖 WealthAI
+A chat assistant that answers balance questions from live vault data and gives quick guidance. For the hackathon it is keyword-based, the starting point for a real AI advisor.
+
+</td>
+</tr>
+</table>
+
+Every money movement between vaults, users and goals runs as a single **atomic PostgreSQL function**, so a balance can never be debited without the matching credit and transaction record.
+
+## 📱 Screenshots
+
+<div align="center">
+<table>
+<tr>
+<td align="center"><img src="docs/screenshots/dashboard.png" width="230" alt="Dashboard"><br><sub><b>Dashboard</b>: total balance and all three vaults</sub></td>
+<td align="center"><img src="docs/screenshots/transfer.png" width="230" alt="Transfer money"><br><sub><b>Transfers</b>: by WealthNest ID or email</sub></td>
+<td align="center"><img src="docs/screenshots/emergency.png" width="230" alt="Emergency Vault"><br><sub><b>Emergency Vault</b>: insurance and incentive</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/pension.png" width="230" alt="Pension Nest"><br><sub><b>Pension Nest</b>: target year, lock and vesting</sub></td>
+<td align="center"><img src="docs/screenshots/goals.png" width="230" alt="Smart Goals"><br><sub><b>Smart Goals</b>: progress and allocation</sub></td>
+<td align="center"><img src="docs/screenshots/wealthai.png" width="230" alt="WealthAI"><br><sub><b>WealthAI</b>: balance answers in chat</sub></td>
+</tr>
+</table>
+<sub>Screens captured from a local build with sample data.</sub>
+</div>
+
+## 🧠 How it works
+
+```mermaid
+flowchart LR
+    U(["📱 User"]) --> APP["React 19 + Vite<br/>mobile-first UI"]
+    APP -->|"sign up / log in"| AUTH["Supabase Auth"]
+    APP -->|"reads"| DB[("PostgreSQL<br/>profiles · vaults<br/>transactions · goals")]
+    APP -->|"money moves via RPC"| FN["Atomic SQL functions<br/>transfers · goals · incentives"]
+    AUTH -->|"on sign-up trigger"| DB
+    FN --> DB
+    RLS{{"Row-level security:<br/>users only see their own rows"}} -.-> DB
+```
+
+- **Sign-up does the setup.** A database trigger creates the user's profile, a unique 6-digit WealthNest ID and their three empty vaults.
+- **Row-level security everywhere.** Every table is locked so each user can read and change only their own rows; the browser only ever holds the public anon key.
+- **Atomic money movement.** Peer-to-peer transfers, vault-to-vault transfers, goal allocation and the parking incentive are PostgreSQL functions that validate balances and write every side of the transaction in one step.
+
+### Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Frontend | React 19, React Router 7, Vite 7 |
+| Styling | Tailwind CSS with a custom forest-green and gold theme |
+| Backend | Supabase: Auth, PostgreSQL, row-level security, RPC functions |
+| Tooling | ESLint, PostCSS, Autoprefixer |
+
+## 🚀 Run it yourself
+
+You'll need Node.js 20+ and a free [Supabase](https://supabase.com) project.
+
+```bash
+git clone https://github.com/parthbtw/WealthNest-Hackathon.git
+cd WealthNest-Hackathon
+npm install
+cp .env.example .env   # add your Supabase URL and anon key
+npm run dev            # http://localhost:5000
+```
+
+Then run [`supabase_schema.sql`](supabase_schema.sql) once in your Supabase SQL Editor to create the tables, policies and functions. The full walkthrough, with troubleshooting, is in **[docs/QUICK_START.md](docs/QUICK_START.md)**.
+
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Start the dev server on port 5000 |
+| `npm run build` | Build for production into `dist/` |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | Lint the code with ESLint |
+
+## 📂 Project structure
+
+```
+WealthNest-Hackathon/
+├── src/
+│   ├── pages/                  # Splash, Login, Signup, Dashboard, vault pages, Goals, WealthAI
+│   ├── components/             # BalanceCard, ProtectedRoute
+│   ├── contexts/AuthContext.jsx
+│   ├── lib/supabaseClient.js   # reads VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY
+│   └── App.jsx                 # routes
+├── supabase_schema.sql         # tables, RLS policies, triggers and RPC functions
+├── docs/                       # setup guide, feature notes, images
+└── public/favicon.svg
+```
+
+## 📚 Documentation
+
+| Guide | What's inside |
+| --- | --- |
+| [Quick start](docs/QUICK_START.md) | Supabase setup, environment variables and troubleshooting |
+| [Database setup](docs/DATABASE_SETUP.md) | Creating and checking the schema |
+| [Micro-Savings deposits](docs/MICRO_SAVINGS_MODAL.md) | The deposit modal and payment-method options |
+| [Deposits](docs/DEPOSIT_FEATURE.md) | How deposits update balances and transactions |
+| [Withdrawals](docs/WITHDRAWAL_FEATURE.md) | Withdrawal rules and fees |
+| [Pension Nest](docs/PENSION_VAULT_FEATURES.md) | Target year, lock, vesting and bonus rules |
+| [Smart Goals](docs/GOALS_TABLE_SETUP.md) | The goals table and fund allocation |
+
+## 🏆 The hackathon
+
+WealthNest won **1st Place at the UAE Innovation Hackathon 2025**, out of more than 800 registrants. It was built solo by [Parth Kotak](https://github.com/parthbtw) in October 2025, covering the product, the React app and the Supabase database.
+
+## 🛣️ What's next
+
+- An installable, offline-ready PWA for low-connectivity areas
+- Real deposit and cash-out rails with money exchange partners
+- A genuine AI financial coach in place of the keyword-based WealthAI
+- Multilingual support for the communities it is built for
+
+## 📄 License
+
+Released under the [MIT License](LICENSE).
+
+<div align="center">
+<br>
+<sub>Built with 💚 and 🪙 for financial inclusion.</sub>
+</div>
